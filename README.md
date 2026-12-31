@@ -1,39 +1,43 @@
-# 沃克多 Vocdo
+# Vocdo
 
-**你动嘴，它动手。**  
-Speak naturally. Let your computer act.
+**Speak naturally. Let your computer act.**
 
-[官方网站 · Official website](https://vocdo.com) · [问题反馈 · Issues](https://github.com/a514815032/Vocdo/issues)
+Vocdo is a desktop AI voice assistant designed to control your computer with natural spoken instructions — no mouse required for everyday actions.
 
-## 认识沃克多
+[Download Windows Public Beta](https://github.com/a514815032/Vocdo/releases/download/v0.5.0-beta.2/Vocdo-Windows-x64-0.5.0-beta.2-portable.zip) · [Release notes](https://github.com/a514815032/Vocdo/releases/tag/v0.5.0-beta.2) · [Official website](https://vocdo.com)
 
-沃克多是一款桌面 AI 语音助手。对着电脑说出你的想法，它会尝试理解并执行操作。简单指令在本机处理，复杂任务可连接用户自行配置的 AI 服务。
+## What you can do
 
-- 语音打开应用、操作当前窗口、浏览网页。
-- 根据当前操作环境理解后续指令。
-- 按需完成文档、表格等后台任务，具体能力取决于所配置的模型。
-- 支持随时停止；敏感操作有确认机制。
-- 支持本地语音识别，复杂任务须自行配置适用的 AI 服务。
+- Open applications, interact with windows, and browse the web using your voice.
+- Follow up naturally: open a browser, then ask Vocdo to search for something.
+- Run common local commands on your device.
+- Connect your own supported AI service for more complex tasks, including document and spreadsheet work.
+- Stop an operation when necessary; sensitive actions have confirmation safeguards.
 
-## 免费公测 · Public beta
+## Get started
 
-Windows 10 22H2 / Windows 11（x64）公测版正在准备中。**目前尚未开放下载。**  
-macOS 版本仍在适配和真机验证中。
+**Windows public beta — v0.5.0-beta.2 is available now, free of charge.**
 
-公测版将以编译好的便携 ZIP 通过 GitHub Releases 发布；无需注册沃克多账号。第三方 AI 服务可能另行收费。AI 可能误识别或误操作，请备份重要文件并自行核对操作结果。
+Supports Windows 10 22H2 and Windows 11 (x64). A Vocdo account is not required.
 
-Windows 公测候选程序尚未完成代码签名。请勿关闭系统安全防护。正式下载开放后，将提供相应 SHA-256 校验值、使用说明、隐私政策、用户协议与第三方许可。
+1. [Download the portable ZIP](https://github.com/a514815032/Vocdo/releases/download/v0.5.0-beta.2/Vocdo-Windows-x64-0.5.0-beta.2-portable.zip).
+2. Extract the ZIP into a folder and launch `Vocdo.exe`.
+3. Read the first-launch notices, configure your microphone, and choose a supported AI connection if needed.
 
-## About Vocdo
+The current beta interface is primarily in Simplified Chinese. Additional interface languages are in development. The macOS version is undergoing compatibility and real-device validation and is not available for download yet.
 
-Vocdo is a desktop AI voice assistant that connects natural language with computer actions. Common local commands can run on-device; complex tasks depend on the AI provider you configure. The Windows x64 public beta is in preparation, and macOS is not yet available.
+## Safety and privacy
 
-This repository hosts product information, public release notes, and issue reports. **Vocdo is proprietary software, not an open-source project.** No application source code is published here. Third-party components remain subject to their respective licenses.
+This is an early public beta, not a production-ready guarantee. AI may misunderstand instructions or operate incorrectly. Back up important files and verify critical actions and results.
+
+The Windows beta is currently unsigned. Do not disable your operating system's security protections. Check the SHA-256 checksum and read the user agreement, privacy policy and third-party notices included with the release. Third-party AI services have their own terms and may charge separately.
+
+Vocdo is proprietary, closed-source software. This repository hosts product information, public releases, and feedback, not the application's source code. Third-party components retain their respective licenses.
 
 ## Feedback
 
+- [Report an issue or suggest a feature](https://github.com/a514815032/Vocdo/issues)
 - Email: [info@vocdo.com](mailto:info@vocdo.com)
-- Issues: [提交问题 / Report an issue](https://github.com/a514815032/Vocdo/issues)
+- Website: [vocdo.com](https://vocdo.com)
 
-反馈中请勿提供 API 密钥、账号凭据、个人资料或含敏感信息的截图。  
-Please do not include API keys, credentials, or private data in reports.
+Please do not include API keys, account credentials, personal data, or sensitive screenshots in reports.
